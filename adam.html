@@ -4,14 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#141414" />
+    <style>
+      html, body { margin: 0; background: #141414; color: #F0F4F6; }
+      .site-loading { min-height: 100svh; display: grid; place-items: center; }
+      .site-loading::after { content: ""; width: 26px; height: 26px; border: 2px solid #34312b; border-top-color: #d7b76c; border-radius: 50%; animation: loading-spin .8s linear infinite; }
+      @keyframes loading-spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .site-loading::after { animation: none; } }
+    </style>
+    <link rel="preload" as="font" href="/dr-denio/adam-Actay-Regular.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="/dr-denio/adam-ActayWide-Bold.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="/dr-denio/adam-Montserrat-Regular.woff2" type="font/woff2" crossorigin />
     <link rel="canonical" href="https://adam-dadaev-dentist.dogasevrahim.chatgpt.site/" />
     <link rel="preload" as="image" href="/dr-denio/adam-denio-cover.webp" fetchpriority="high" />
     <meta name="description" content="Адам Дадаев — стоматолог-терапевт и ортопед. Услуги, адрес и запись на приём." />
     <title>Адам Дадаев — стоматолог</title>
-    <script type="module" crossorigin src="/dr-denio/adam-index-Bqcikl2o.js"></script>
-    <link rel="stylesheet" crossorigin href="/dr-denio/adam-index-qjW3zdG6.css">
+    <script type="module" crossorigin src="/dr-denio/adam-index-F32lyOHa.js"></script>
+    <link rel="stylesheet" crossorigin href="/dr-denio/adam-index-kxobtt4v.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="site-loading" role="status" aria-label="Загрузка сайта"></div></div>
+    <noscript><p>Для просмотра сайта включите JavaScript. Запись: <a href="tel:+79030133395">+7 (903) 013-33-95</a>.</p></noscript>
   </body>
 </html>
